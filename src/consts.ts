@@ -91,6 +91,15 @@ export const APPS: App[] = [
     slug: "TobiBar",
   },
   {
+    name: "TobiPhone",
+    tagline: {
+      en: "An Android phone in the Mac's Finder sidebar: browse, preview and drag files, over a USB cable or Wi-Fi.",
+      de: "Ein Android-Handy in der Finder-Seitenleiste des Mac: Dateien durchsuchen, ansehen und ziehen, per USB-Kabel oder WLAN.",
+    },
+    platform: "macOS · Android",
+    slug: "TobiPhone",
+  },
+  {
     name: "kAIros",
     tagline: {
       en: "AI-guided goal tracking: conversational goal setup, reminders and progress with local-LLM integration.",

@@ -1,0 +1,66 @@
+---
+title: "TobiPhone, Privacy Policy"
+slug: "/projects/tobiphone/privacy"
+description: "Privacy Policy for the TobiPhone Android app"
+date: "12/04/2026"
+---
+
+import LegalAddress from "@components/LegalAddress.astro"
+
+_Last updated: 4 December 2026_
+
+TobiPhone shows the files on your Android phone in the Finder on your Mac. The Android app is the phone side of that: it lets a Mac you paired read and change the phone's files over your Wi-Fi. This policy applies to the TobiPhone Android app.
+
+## Controller
+
+<LegalAddress lang="en" />
+
+Email: inquiry@leinss.xyz
+
+## The short version
+
+- **No account and no TobiPhone server.** Files go straight from your phone to your Mac on your own network. They never pass through us or anybody else.
+- **No tracking, no ads, no analytics.** The app collects nothing about you and sends nothing to us.
+- **Only Macs you paired** can reach the phone, and only while sharing is on.
+
+## What the app does with your files
+
+While sharing is on, the app runs a small server on your phone. It announces itself on your Wi-Fi with Bonjour, so your Mac can find it, and it answers only Macs you paired. A Mac is paired once with the six-digit code shown on the phone. The connection is encrypted with HTTPS, using a certificate made on the phone.
+
+The paired Mac can then list folders, read files and their thumbnails, add, rename, move and delete files, as you do in the Finder. Thumbnails are made on the phone. Nothing is copied anywhere else.
+
+## What the app stores on your phone
+
+- The Macs you paired, with their name, the pairing date and the key that lets them in.
+- Whether sharing is on, and an internal number for each storage (internal storage, SD card).
+- The Mac app writes a small hidden file named `.tobiphone-id` to the top of your internal storage. It holds a random ID, so the Mac knows the phone is the same one over a cable and over Wi-Fi. It contains nothing about you.
+
+Remove a Mac under "Paired Macs" in the app, and it cannot reach the phone again. Uninstalling the app deletes everything it stored. The `.tobiphone-id` file stays until you delete it.
+
+## Permissions
+
+- **All files access**, so the Mac can show every folder on the phone, the same as with a USB cable. The app reads and changes files only when the paired Mac asks for it.
+- **Internet**, for the connection to your Mac over your Wi-Fi. The app contacts no server on the internet.
+- **Foreground service and notifications**, to keep sharing running while it is on, with the notification Android requires for that.
+- **Wake lock**, so a copy in progress does not stop when the screen turns off.
+- **Start at boot**, to turn sharing back on after a restart, if it was on before.
+
+## Data sharing & sale
+
+We do not collect your data, so there is nothing for us to share or sell.
+
+## Children
+
+TobiPhone is not directed at children and does not knowingly collect data from anyone.
+
+## Your rights (GDPR)
+
+Because TobiPhone keeps your data only on your own devices and we hold none of it, you remain in full control: removing a paired Mac, or uninstalling the app, removes the data. For any questions about this policy you can contact us at inquiry@leinss.xyz. The general [leinss.xyz privacy policy](/privacy) additionally describes your GDPR rights and the supervisory authority you may contact.
+
+## Changes
+
+If this policy changes, the updated version will be published at this URL with a new date.
+
+## Contact
+
+Questions: **inquiry@leinss.xyz**
