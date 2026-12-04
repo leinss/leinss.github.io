@@ -1,0 +1,65 @@
+---
+title: "TobiPhone, Datenschutzerklärung"
+description: "Datenschutzerklärung für die Android-App TobiPhone"
+date: "12/04/2026"
+---
+
+import LegalAddress from "@components/LegalAddress.astro"
+
+_Zuletzt aktualisiert: 4. Dezember 2026_
+
+TobiPhone zeigt die Dateien Ihres Android-Handys im Finder auf Ihrem Mac. Die Android-App ist die Seite auf dem Handy: Sie lässt einen gekoppelten Mac die Dateien des Handys über Ihr WLAN lesen und ändern. Diese Erklärung gilt für die Android-App TobiPhone.
+
+## Verantwortlicher
+
+<LegalAddress lang="de" />
+
+E-Mail: inquiry@leinss.xyz
+
+## Kurz gesagt
+
+- **Kein Konto und kein TobiPhone-Server.** Dateien gehen direkt vom Handy zu Ihrem Mac in Ihrem eigenen Netz. Sie laufen nie über uns oder Dritte.
+- **Kein Tracking, keine Werbung, keine Analyse.** Die App erfasst nichts über Sie und sendet nichts an uns.
+- **Nur gekoppelte Macs** erreichen das Handy, und nur, solange die Freigabe an ist.
+
+## Was die App mit Ihren Dateien macht
+
+Solange die Freigabe an ist, läuft auf dem Handy ein kleiner Server. Er meldet sich per Bonjour in Ihrem WLAN, damit Ihr Mac ihn findet, und antwortet nur gekoppelten Macs. Gekoppelt wird ein Mac einmal mit dem sechsstelligen Code, den das Handy anzeigt. Die Verbindung ist per HTTPS verschlüsselt, mit einem Zertifikat, das auf dem Handy erzeugt wird.
+
+Der gekoppelte Mac kann dann Ordner auflisten, Dateien und ihre Vorschaubilder lesen sowie Dateien hinzufügen, umbenennen, verschieben und löschen, so wie Sie es im Finder tun. Die Vorschaubilder entstehen auf dem Handy. Nichts wird anderswohin kopiert.
+
+## Was die App auf dem Handy speichert
+
+- Die gekoppelten Macs mit Namen, Datum der Kopplung und dem Schlüssel, der sie hineinlässt.
+- Ob die Freigabe an ist, und eine interne Nummer für jeden Speicher (interner Speicher, SD-Karte).
+- Die Mac-App legt oben im internen Speicher eine kleine versteckte Datei namens `.tobiphone-id` an. Sie enthält eine Zufallskennung, damit der Mac das Handy über Kabel und WLAN als dasselbe erkennt. Über Sie enthält sie nichts.
+
+Entfernen Sie einen Mac in der App unter „Paired Macs“, kann er das Handy nicht mehr erreichen. Beim Deinstallieren löscht die App alles, was sie gespeichert hat. Die Datei `.tobiphone-id` bleibt, bis Sie sie löschen.
+
+## Berechtigungen
+
+- **Zugriff auf alle Dateien**, damit der Mac jeden Ordner des Handys zeigen kann, wie beim USB-Kabel. Die App liest und ändert Dateien nur, wenn der gekoppelte Mac danach fragt.
+- **Internet**, für die Verbindung zu Ihrem Mac über Ihr WLAN. Die App kontaktiert keinen Server im Internet.
+- **Vordergrunddienst und Benachrichtigungen**, damit die Freigabe läuft, solange sie an ist, mit der Benachrichtigung, die Android dafür verlangt.
+- **Wake Lock**, damit eine laufende Kopie nicht abbricht, wenn der Bildschirm ausgeht.
+- **Start nach dem Hochfahren**, um die Freigabe nach einem Neustart wieder einzuschalten, wenn sie vorher an war.
+
+## Weitergabe und Verkauf von Daten
+
+Wir erheben Ihre Daten nicht, also gibt es nichts weiterzugeben oder zu verkaufen.
+
+## Kinder
+
+TobiPhone richtet sich nicht an Kinder und erhebt wissentlich von niemandem Daten.
+
+## Ihre Rechte (DSGVO)
+
+Weil TobiPhone Ihre Daten nur auf Ihren eigenen Geräten hält und wir keine davon haben, behalten Sie die volle Kontrolle: Das Entfernen eines gekoppelten Macs oder das Deinstallieren der App entfernt die Daten. Fragen zu dieser Erklärung beantworten wir unter inquiry@leinss.xyz. Die allgemeine [Datenschutzerklärung von leinss.xyz](/de/datenschutz) beschreibt zusätzlich Ihre Rechte nach der DSGVO und die Aufsichtsbehörde, an die Sie sich wenden können.
+
+## Änderungen
+
+Ändert sich diese Erklärung, erscheint die neue Fassung unter dieser Adresse mit neuem Datum.
+
+## Kontakt
+
+Fragen: **inquiry@leinss.xyz**
