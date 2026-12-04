@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang="de"><head><!-- Global Metadata --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/x-icon" href="/favicon.ico" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/x-icon" href="/favicon.ico" media="(prefers-color-scheme: light)"><link rel="icon" type="image/x-icon" href="/favicon.ico"><meta name="generator" content="Astro v7.2.0"><!-- Sitemap --><link rel="sitemap" href="/sitemap-index.xml"><!-- Font preloads --><link rel="preload" href="/_astro/ibm-plex-sans-latin-400-normal.CDDApCn2.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/ibm-plex-sans-latin-500-normal.6ng42L7E.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/ibm-plex-sans-latin-600-normal.CuJfVYMP.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/lora-latin-400-normal.DnxXpLNu.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/lora-latin-600-normal.B-3RcLOQ.woff2" as="font" type="font/woff2" crossorigin><!-- Canonical URL --><link rel="canonical" href="https://leinss.xyz/de/projects/tobiphone/privacy/"><!-- hreflang alternates (translated content) --><link rel="alternate" hreflang="de" href="https://leinss.xyz/de/projects/tobiphone/privacy/"><link rel="alternate" hreflang="en" href="https://leinss.xyz/projects/tobiphone/privacy/"><!-- Primary Meta Tags --><title>TobiPhone, Datenschutzerklärung | Tobias Leinss</title><meta name="title" content="TobiPhone, Datenschutzerklärung | Tobias Leinss"><meta name="description" content="Datenschutzerklärung für die Android-App TobiPhone"><!-- Open Graph / Facebook --><meta property="og:type" content="website"><meta property="og:url" content="https://leinss.xyz/de/projects/tobiphone/privacy/"><meta property="og:title" content="TobiPhone, Datenschutzerklärung | Tobias Leinss"><meta property="og:description" content="Datenschutzerklärung für die Android-App TobiPhone"><meta property="og:image" content="https://leinss.xyz/og.png"><!-- Twitter --><meta property="twitter:card" content="summary_large_image"><meta property="twitter:url" content="https://leinss.xyz/de/projects/tobiphone/privacy/"><meta property="twitter:title" content="TobiPhone, Datenschutzerklärung | Tobias Leinss"><meta property="twitter:description" content="Datenschutzerklärung für die Android-App TobiPhone"><meta property="twitter:image" content="https://leinss.xyz/og.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.DW-LBy1z.js"></script><!-- RSS Link --><link rel="alternate" type="application/rss+xml" title="Tobias Leinss" href="https://leinss.xyz/de/rss.xml"><!-- JSON-LD Structured Data --><script defer src="https://umami.funnel.leinss.xyz/script.js" data-website-id="bd21affd-05bc-4aeb-b312-c913f438ca90"></script><script type="module" src="/_astro/Head.astro_astro_type_script_index_0_lang.B7wsORg7.js"></script><script type="module">window.addEventListener(`load`,()=>{typeof feather<`u`&&feather.replace()}),document.addEventListener(`astro:before-swap`,e=>[...e.newDocument.head.querySelectorAll(`link[as="font"]`)].forEach(e=>e.remove()));</script><script>
+  function init() {
+    preloadTheme();
+    onScroll();
+    animate();
+
+    // Initialize feather icons
+    if (typeof feather !== 'undefined') {
+      feather.replace();
+    }
+
+    const backToTop = document.getElementById("back-to-top");
+    backToTop?.addEventListener("click", (event) => scrollToTop(event));
+
+    const backToPrev = document.getElementById("back-to-prev");
+    backToPrev?.addEventListener("click", () => window.history.back());
+
+    document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const isDark = document.documentElement.classList.contains("dark");
+        localStorage.setItem("theme", isDark ? "light" : "dark");
+        toggleTheme(!isDark);
+      });
+    });
+
+    document.addEventListener("scroll", onScroll);
+  }
+
+  function animate() {
+    const animateElements = document.querySelectorAll(".animate");
+
+    animateElements.forEach((element, index) => {
+      setTimeout(() => {
+        element.classList.add("show");
+      }, index * 150);
+    });
+  }
+
+  function onScroll() {
+    if (window.scrollY > 0) {
+      document.documentElement.classList.add("scrolled");
+    } else {
+      document.documentElement.classList.remove("scrolled");
+    }
+  }
+
+  function scrollToTop(event) {
+    event.preventDefault();
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  }
+
+function toggleTheme(dark) {
+    const css = document.createElement("style");
+
+    css.appendChild(
+      document.createTextNode(
+        `* {
+             -webkit-transition: none !important;
+             -moz-transition: none !important;
+             -o-transition: none !important;
+             -ms-transition: none !important;
+             transition: none !important;
+          }
+        `,
+      )
+    );
+
+    document.head.appendChild(css);
+
+    if (dark) {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+
+  window.getComputedStyle(css).opacity;
+    document.head.removeChild(css);
+  }
+
+  function preloadTheme() {
+    const userTheme = localStorage.theme;
+
+    if (userTheme === "light" || userTheme === "dark") {
+      toggleTheme(userTheme === "dark");
+    } else {
+      toggleTheme(window.matchMedia("(prefers-color-scheme: dark)").matches);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", () => init());
+  document.addEventListener("astro:after-swap", () => init());
+  preloadTheme();
+</script><link rel="stylesheet" href="/_astro/PageLayout.BaYilj23.css"></head><body><header><div class="mx-auto max-w-[840px] px-5"><div class="flex flex-wrap gap-y-2 justify-between text-base"><a href="/de/" target="_self" class="inline-block decoration-black/15 dark:decoration-white/30 hover:decoration-black/25 dark:hover:decoration-white/50 text-current hover:text-black dark:hover:text-white transition-colors duration-300 ease-in-out"><div class="font-semibold">&lt;Tobias Leinss /&gt;</div></a><nav class="flex flex-wrap gap-x-1 text-base"><a href="/de/uses" target="_self" class="inline-block decoration-black/15 dark:decoration-white/30 hover:decoration-black/25 dark:hover:decoration-white/50 text-current hover:text-black dark:hover:text-white transition-colors duration-300 ease-in-out"><span class="whitespace-nowrap">was ich nutze</span></a><span>/</span><a href="/de/now" target="_self" class="inline-block decoration-black/15 dark:decoration-white/30 hover:decoration-black/25 dark:hover:decoration-white/50 text-current hover:text-black dark:hover:text-white transition-colors duration-300 ease-in-out"><span class="whitespace-nowrap">jetzt</span></a><span>/</span><a href="/de/work" target="_self" class="inline-block decoration-black/15 dark:decoration-white/30 hover:decoration-black/25 dark:hover:decoration-white/50 text-current hover:text-black dark:hover:text-white transition-colors duration-300 ease-in-out">werdegang</a><span>/</span><a href="/de/projects" target="_self" class="inline-block decoration-black/15 dark:decoration-white/30 hover:decoration-black/25 dark:hover:decoration-white/50 text-current hover:text-black dark:hover:text-white transition-colors duration-300 ease-in-out">projekte</a><button data-theme-toggle aria-label="Farbschema wechseln" class="group flex items-center justify-center ml-3 hover:text-black dark:hover:text-white transition-colors duration-300"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden dark:block"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="block dark:hidden"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button></nav></div></div></header><main><div class="mx-auto max-w-[840px] px-5"><div class="space-y-1 my-10"><div class="animate flex items-center gap-1.5"><div class="font-base text-sm"><time datetime="2026-12-04T00:00:00.000Z">4. Dez. 2026</time></div>&bull;<div class="font-base text-sm">4 Min. Lesezeit</div></div><h1 class="animate text-2xl font-semibold text-black dark:text-white">TobiPhone, Datenschutzerklärung</h1></div><article class="longform animate"><p><em>Zuletzt aktualisiert: 4. Dezember 2026</em></p>
+<p>TobiPhone zeigt die Dateien Ihres Android-Handys im Finder auf Ihrem Mac. Die Android-App ist die Seite auf dem Handy: Sie lässt einen gekoppelten Mac die Dateien des Handys über Ihr WLAN lesen und ändern. Diese Erklärung gilt für die Android-App TobiPhone.</p>
+<h2 id="verantwortlicher">Verantwortlicher</h2>
+<p>Tobias Leinss<br>Blumenstr. 73<br>73033 Göppingen<br>Deutschland</p>
+<p>E-Mail: <a href="mailto:inquiry@leinss.xyz">inquiry@leinss.xyz</a></p>
+<h2 id="kurz-gesagt">Kurz gesagt</h2>
+<ul>
+<li><strong>Kein Konto und kein TobiPhone-Server.</strong> Dateien gehen direkt vom Handy zu Ihrem Mac in Ihrem eigenen Netz. Sie laufen nie über uns oder Dritte.</li>
+<li><strong>Kein Tracking, keine Werbung, keine Analyse.</strong> Die App erfasst nichts über Sie und sendet nichts an uns.</li>
+<li><strong>Nur gekoppelte Macs</strong> erreichen das Handy, und nur, solange die Freigabe an ist.</li>
+</ul>
+<h2 id="was-die-app-mit-ihren-dateien-macht">Was die App mit Ihren Dateien macht</h2>
+<p>Solange die Freigabe an ist, läuft auf dem Handy ein kleiner Server. Er meldet sich per Bonjour in Ihrem WLAN, damit Ihr Mac ihn findet, und antwortet nur gekoppelten Macs. Gekoppelt wird ein Mac einmal mit dem sechsstelligen Code, den das Handy anzeigt. Die Verbindung ist per HTTPS verschlüsselt, mit einem Zertifikat, das auf dem Handy erzeugt wird.</p>
+<p>Der gekoppelte Mac kann dann Ordner auflisten, Dateien und ihre Vorschaubilder lesen sowie Dateien hinzufügen, umbenennen, verschieben und löschen, so wie Sie es im Finder tun. Die Vorschaubilder entstehen auf dem Handy. Nichts wird anderswohin kopiert.</p>
+<h2 id="was-die-app-auf-dem-handy-speichert">Was die App auf dem Handy speichert</h2>
+<ul>
+<li>Die gekoppelten Macs mit Namen, Datum der Kopplung und dem Schlüssel, der sie hineinlässt.</li>
+<li>Ob die Freigabe an ist, und eine interne Nummer für jeden Speicher (interner Speicher, SD-Karte).</li>
+<li>Die Mac-App legt oben im internen Speicher eine kleine versteckte Datei namens <code>.tobiphone-id</code> an. Sie enthält eine Zufallskennung, damit der Mac das Handy über Kabel und WLAN als dasselbe erkennt. Über Sie enthält sie nichts.</li>
+</ul>
+<p>Entfernen Sie einen Mac in der App unter „Paired Macs“, kann er das Handy nicht mehr erreichen. Beim Deinstallieren löscht die App alles, was sie gespeichert hat. Die Datei <code>.tobiphone-id</code> bleibt, bis Sie sie löschen.</p>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<ul>
+<li><strong>Zugriff auf alle Dateien</strong>, damit der Mac jeden Ordner des Handys zeigen kann, wie beim USB-Kabel. Die App liest und ändert Dateien nur, wenn der gekoppelte Mac danach fragt.</li>
+<li><strong>Internet</strong>, für die Verbindung zu Ihrem Mac über Ihr WLAN. Die App kontaktiert keinen Server im Internet.</li>
+<li><strong>Vordergrunddienst und Benachrichtigungen</strong>, damit die Freigabe läuft, solange sie an ist, mit der Benachrichtigung, die Android dafür verlangt.</li>
+<li><strong>Wake Lock</strong>, damit eine laufende Kopie nicht abbricht, wenn der Bildschirm ausgeht.</li>
+<li><strong>Start nach dem Hochfahren</strong>, um die Freigabe nach einem Neustart wieder einzuschalten, wenn sie vorher an war.</li>
+</ul>
+<h2 id="weitergabe-und-verkauf-von-daten">Weitergabe und Verkauf von Daten</h2>
+<p>Wir erheben Ihre Daten nicht, also gibt es nichts weiterzugeben oder zu verkaufen.</p>
+<h2 id="kinder">Kinder</h2>
+<p>TobiPhone richtet sich nicht an Kinder und erhebt wissentlich von niemandem Daten.</p>
+<h2 id="ihre-rechte-dsgvo">Ihre Rechte (DSGVO)</h2>
+<p>Weil TobiPhone Ihre Daten nur auf Ihren eigenen Geräten hält und wir keine davon haben, behalten Sie die volle Kontrolle: Das Entfernen eines gekoppelten Macs oder das Deinstallieren der App entfernt die Daten. Fragen zu dieser Erklärung beantworten wir unter <a href="mailto:inquiry@leinss.xyz">inquiry@leinss.xyz</a>. Die allgemeine <a href="/de/datenschutz">Datenschutzerklärung von leinss.xyz</a> beschreibt zusätzlich Ihre Rechte nach der DSGVO und die Aufsichtsbehörde, an die Sie sich wenden können.</p>
+<h2 id="änderungen">Änderungen</h2>
+<p>Ändert sich diese Erklärung, erscheint die neue Fassung unter dieser Adresse mit neuem Datum.</p>
+<h2 id="kontakt">Kontakt</h2>
+<p>Fragen: <strong><a href="mailto:inquiry@leinss.xyz">inquiry@leinss.xyz</a></strong></p></article></div></main><footer class="animate"><div class="mx-auto max-w-[840px] px-5"><div class="relative"><div class="absolute right-0 -top-20"><button id="back-to-top" class="relative group w-fit flex pl-8 pr-3 py-1.5 flex-nowrap rounded-sm border border-black/15 dark:border-white/20 hover:bg-black/5 dark:hover:bg-white/5 hover:text-black dark:hover:text-white transition-colors duration-300 ease-in-out"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="absolute top-1/2 left-2 -translate-y-1/2 size-4 stroke-2 fill-none stroke-current rotate-90"><line x1="5" y1="12" x2="19" y2="12" class="translate-x-2 group-hover:translate-x-0 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-in-out"></line><polyline points="12 5 5 12 12 19" class="translate-x-1 group-hover:translate-x-0 transition-transform duration-300 ease-in-out"></polyline></svg><div class="text-sm">Nach oben</div></button></div></div><div class="rounded-lg border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/5 p-6 mt-4"><h2 class="font-semibold text-black dark:text-white mb-1">Auf dem Laufenden bleiben</h2><p class="text-sm mb-4">Ab und zu Neuigkeiten zu meinen Projekten, Technik und neuen Blogartikeln.</p><form id="newsletter-form" class="flex gap-2"><label for="newsletter-email" class="sr-only">E-Mail-Adresse</label><input id="newsletter-email" type="email" placeholder="ihre@email.de" required class="flex-1 min-w-0 px-3 py-2 text-sm rounded-md border border-black/15 dark:border-white/15 bg-white dark:bg-slate-800 text-black dark:text-white placeholder:text-black/40 dark:placeholder:text-white/40 focus:outline-hidden focus:ring-1 focus:ring-black/25 dark:focus:ring-white/25"><button id="newsletter-btn" type="submit" class="px-4 py-2 text-sm font-medium rounded-md bg-black dark:bg-white text-white dark:text-black hover:bg-black/80 dark:hover:bg-white/80 transition-colors whitespace-nowrap">Abonnieren</button></form><p id="newsletter-status" class="text-sm mt-2 hidden" role="alert" aria-live="polite"></p><!-- opacity-80, not 50: at 50 this small print sat at 2.4:1 against the
+       card background, well under the 4.5:1 WCAG AA needs, and it carries the
+       privacy notice. 75 was still short at 4.45:1. --><p class="text-xs mt-2 opacity-80">Kein Spam, jederzeit abbestellbar. Ihre E-Mail-Adresse liegt bei <a href="https://listmonk.app" target="_blank" rel="noopener" class="underline">Listmonk</a> (selbst gehostet) und wird nur für diesen Newsletter genutzt. Mehr in der <a href="/de/datenschutz" class="underline">Datenschutzerklärung</a>.</p></div><script>(function(){const LISTMONK_URL = "https://newsletter.funnel.leinss.xyz/api/public/subscription";
+const LIST_UUID = "56525a08-c916-4c7c-ae2c-36481da13071";
+const MESSAGES = {"submit":"Abonnieren","busy":"Wird angemeldet...","done":"Danke! Bitte bestätigen Sie die Anmeldung in Ihrem Postfach.","error":"Das hat nicht geklappt. Bitte versuchen Sie es noch einmal."};
+
+  document.getElementById('newsletter-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = document.getElementById('newsletter-email').value;
+    const btn = document.getElementById('newsletter-btn');
+    const status = document.getElementById('newsletter-status');
+
+    btn.disabled = true;
+    btn.textContent = MESSAGES.busy;
+    status.classList.add('hidden');
+
+    try {
+      const res = await fetch(LISTMONK_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, list_uuids: [LIST_UUID] })
+      });
+
+      if (res.ok || res.status === 409) {
+        status.textContent = MESSAGES.done;
+        status.className = 'text-sm mt-2 text-green-600 dark:text-green-400';
+        document.getElementById('newsletter-email').value = '';
+      } else {
+        throw new Error('Failed');
+      }
+    } catch (err) {
+      console.error('Newsletter subscription failed:', err);
+      status.textContent = MESSAGES.error;
+      status.className = 'text-sm mt-2 text-red-600 dark:text-red-400';
+    }
+
+    status.classList.remove('hidden');
+    btn.disabled = false;
+    btn.textContent = MESSAGES.submit;
+  });
+})();</script><div class="flex flex-wrap justify-between items-center gap-y-2 mt-6"><div class="whitespace-nowrap">&copy; 2026 | Tobias Leinss</div><div class="flex gap-4 order-last basis-full sm:order-none sm:basis-auto"><a href="/de/datenschutz" class="underline">Datenschutzerklärung</a><a href="/de/impressum" class="underline">Impressum</a></div><div class="flex items-center gap-1"><a href="/projects/tobiphone/privacy/" hreflang="en" lang="en" aria-label="English" title="English" class="h-9 px-2 flex items-center gap-1.5 rounded-full hover:bg-black/10 dark:hover:bg-white/10 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="m478.33 433.6-90-218a22 22 0 0 0-40.67 0l-90 218a22 22 0 1 0 40.67 16.79L316.66 406h102.67l18.33 44.39A22 22 0 0 0 458 464a22 22 0 0 0 20.32-30.4zM334.83 362 368 281.65 401.17 362zm-66.99-19.08a22 22 0 0 0-4.89-30.7c-.2-.15-15-11.13-36.49-34.73 39.65-53.68 62.11-114.75 71.27-143.49H330a22 22 0 0 0 0-44H214V70a22 22 0 0 0-44 0v20H54a22 22 0 0 0 0 44h197.25c-9.52 26.95-27.05 69.5-53.79 108.36-31.41-41.68-43.08-68.65-43.17-68.87a22 22 0 0 0-40.58 17c.58 1.38 14.55 34.23 52.86 83.93.92 1.19 1.83 2.35 2.74 3.51-39.24 44.35-77.74 71.86-93.85 80.74a22 22 0 1 0 21.07 38.63c2.16-1.18 48.6-26.89 101.63-85.59 22.52 24.08 38 35.44 38.93 36.1a22 22 0 0 0 30.75-4.9z"></path></svg><span class="uppercase">en</span></a><button id="theme-toggle" data-theme-toggle aria-label="Farbschema wechseln" class="group size-9 flex items-center justify-center rounded-full hover:bg-black/10 dark:hover:bg-white/10 transition-colors"><!-- Sun icon (shown in dark mode) --><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden dark:block"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg><!-- Moon icon (shown in light mode) --><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="block dark:hidden"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button></div></div></div></footer></body></html>
