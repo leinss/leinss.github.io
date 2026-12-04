@@ -2,6 +2,7 @@
 title: "finanzplanr"
 description: "A financial planning platform built for the DACH region: household budgeting, automatic statement parsing and AI-generated insights, on web and mobile."
 date: "Feb 2026"
+demoURL: "https://finanzplanr.de"
 ---
 
 **finanzplanr** is a financial platform tailored to the DACH region (Germany, Austria, Switzerland), focused on private households. It brings budgeting, account overview and planning together in one place, available as both a web app and a mobile app that share the same backend.

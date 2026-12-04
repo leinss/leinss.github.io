@@ -2,6 +2,7 @@
 title: "finanzplanr"
 description: "Eine Plattform für die Finanzplanung in der DACH-Region: Haushaltsbudget, automatisches Auslesen von Kontoauszügen und KI-generierte Auswertungen, im Web und auf dem Handy."
 date: "Feb 2026"
+demoURL: "https://finanzplanr.de"
 ---
 
 **finanzplanr** ist eine Finanzplattform, zugeschnitten auf die DACH-Region (Deutschland, Österreich, Schweiz) und ausgerichtet auf private Haushalte. Sie bringt Budget, Kontenüberblick und Planung an einem Ort zusammen, als Web-App und als mobile App, die sich dasselbe Backend teilen.
