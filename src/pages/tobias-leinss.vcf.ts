@@ -45,7 +45,7 @@ export const GET: APIRoute = async ({ site }) => {
     `N:${text(last)};${text(first)};;;`,
     `FN:${text(SITE.NAME)}`,
     `TITLE:${text(CONTACT.TITLE)}`,
-    `EMAIL;TYPE=INTERNET:${SITE.EMAIL}`,
+    `EMAIL;TYPE=INTERNET:${CONTACT.EMAIL}`,
     `URL:${new URL("/", site).toString()}`,
     "item1.URL:" + CONTACT.LINE,
     "item1.X-ABLabel:LINE",

@@ -1,8 +1,8 @@
 ---
 // The contact card a QR code on Tobias's phone lock screen opens. Built for a
-// phone held at arm's length: one column, large tap targets, LINE first because
-// that is what people in Thailand use. English only, so there is no /de/ twin;
-// the footer's language link falls back to the German home page.
+// phone held at arm's length: one column, large tap targets. English only, so
+// there is no /de/ twin; the footer's language link falls back to the German
+// home page.
 import Container from "@components/Container.astro"
 import { CONTACT, CONTACT_VCARD_PATH, SITE } from "@consts"
 import PageLayout from "@layouts/PageLayout.astro"
@@ -16,7 +16,7 @@ const button =
   "flex items-center gap-3 w-full py-3 px-4 rounded-lg border border-black/15 dark:border-white/20 hover:bg-black/5 dark:hover:bg-white/5 hover:text-black dark:hover:text-white transition-colors duration-300 ease-in-out"
 ---
 
-<PageLayout title="Contact" description={`${CONTACT.TITLE}, based in ${CONTACT.LOCATION}. LINE, email and profiles.`}>
+<PageLayout title="Contact" description={`${CONTACT.TITLE}, based in ${CONTACT.LOCATION}. email, LinkedIn, GitHub and LINE.`}>
   <Container>
     <div class="animate flex flex-col items-center text-center gap-3">
       <Image
@@ -36,30 +36,23 @@ const button =
 
     <p class="animate mt-6">{CONTACT.INTRO}</p>
 
+    {/* Save contact comes first and is the only filled button: the file
+        holds every detail below, so one tap covers the whole card. */}
     <ul class="animate mt-8 flex flex-col gap-3">
-      {/* LINE's brand green is #06C755, but white text on it is 2.3:1. This
-          darker green keeps the white label at 5:1, above the 4.5:1 minimum. */}
       <li>
         <a
-          href={CONTACT.LINE}
-          target="_blank"
-          rel="noopener"
-          class="flex items-center gap-3 w-full py-3 px-4 rounded-lg font-semibold text-white bg-[#04803A] hover:bg-[#036B30] transition-colors duration-300 ease-in-out"
+          href={CONTACT_VCARD_PATH}
+          download="tobias-leinss.vcf"
+          class="flex items-center gap-3 w-full py-3 px-4 rounded-lg font-semibold bg-black text-white dark:bg-white dark:text-black hover:opacity-85 transition-opacity duration-300 ease-in-out"
         >
-          <i data-feather="message-circle" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
-          <span>Add me on LINE</span>
-        </a>
-      </li>
-      <li>
-        <a href={CONTACT_VCARD_PATH} download="tobias-leinss.vcf" class={button}>
           <i data-feather="user-plus" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
           <span>Save contact</span>
         </a>
       </li>
       <li>
-        <a href={`mailto:${SITE.EMAIL}`} class={button}>
+        <a href={`mailto:${CONTACT.EMAIL}`} class={button}>
           <i data-feather="mail" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
-          <span>{SITE.EMAIL}</span>
+          <span>{CONTACT.EMAIL}</span>
         </a>
       </li>
       {
@@ -72,6 +65,12 @@ const button =
           </li>
         ))
       }
+      <li>
+        <a href={CONTACT.LINE} target="_blank" rel="noopener" class={button}>
+          <i data-feather="message-circle" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
+          <span>LINE</span>
+        </a>
+      </li>
       <li>
         <a href="/" class={button}>
           <i data-feather="globe" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
