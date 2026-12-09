@@ -19,6 +19,7 @@ const staticPages = (await getCollection("staticPages"))
   // not site navigation.
   .filter((page) => !page.data.draft && entryLang(page.id) === lang)
   .filter((page) => !stripLang(page.id).includes("/") && !legalIds.includes(page.id))
+  .filter((page) => page.data.nav !== false)
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, SITE.NUM_POSTS_ON_HOMEPAGE)
 ---

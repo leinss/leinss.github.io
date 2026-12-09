@@ -66,6 +66,8 @@ const staticPages = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     draft: z.boolean().optional(),
+    // false keeps a top-level page out of the header nav; it stays reachable by link.
+    nav: z.boolean().optional(),
     // Id of the English page this one translates, for a translation whose URL
     // is not the English path under de/ (de/impressum translates imprint).
     // Without it, de/foo pairs with foo.

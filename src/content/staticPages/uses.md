@@ -2,7 +2,9 @@
 title: "Uses"
 slug: "/uses"
 description: "The hardware, tools and services I use to build my apps and run my infrastructure."
-date: "2026-10-28"
+date: "2026-12-09"
+# Linked from the Now page; kept out of the header nav.
+nav: false
 ---
 
 A snapshot of what I build with. Inspired by [uses.tech](https://uses.tech). The bias throughout is toward things that work offline, keep data local, and can be rebuilt from a file in a repository rather than a click in a dashboard.
@@ -39,7 +41,16 @@ This site, and most of my web work:
 ## Mobile and desktop
 
 - **Kotlin** for Android, **Swift** for macOS, **TypeScript** where a thing should run everywhere.
+- **React Native** and **Expo** for apps that ship to both phones, the [hiir](https://hiir.world) app among them.
 - **A self-hosted F-Droid repository** plus GitHub Releases for distributing Android builds, so an install does not require a store account.
+
+## Backend and blockchain
+
+- **TypeScript on Node.js** for most services, **Python** for MCP servers and data work.
+- **C# and .NET** inside the Nethermind execution client, where the Circles indexer runs as a plugin.
+- **Go** and **Rust** for tooling around validator clients, from my time at a staking operator.
+- **Solidity** with **Foundry** for smart contracts.
+- **REST** and **GraphQL** for the APIs on top.
 
 ## On-device and AI tooling
 
@@ -47,15 +58,18 @@ This site, and most of my web work:
 - **On-device speech**: transcription and text-to-speech that run on the phone, so audio never leaves it. TobiBoard dictates with Parakeet TDT 0.6B through sherpa-onnx.
 - **On-device LLMs**: Qwen 2.5 through MediaPipe drives TobiBoard's text fix, so the default path needs neither a key nor a network.
 - **Bring-your-own-key** cloud models as the opt-in alternative in my apps. The key stays on the user's device and calls go to the provider *you* choose.
+- **MCP** to hand an agent real tools: I wrote the Circles servers for debugging, the marketplace and trust scores.
+- **LangChain** and **LangGraph** for agent pipelines, and retrieval where a model has to answer from my own documents.
 
 ## Infrastructure and self-hosting
 
 The professional half of this list, and the part I would defend hardest in an interview.
 
 - **Ansible** for everything. If a box needs a change, it happens in a role and gets applied, not typed into a shell.
-- **Docker** and **Traefik** for services and routing.
-- **Prometheus, Grafana, Loki and Alertmanager** for metrics, logs and paging, with **Blackbox** for external probes and **cAdvisor** for container-level detail. An alert that cannot fire is worse than no alert, so the rules have their own unit tests that run in CI.
+- **Docker** and **Traefik** for services and routing. **Kubernetes** and **Helm** when a team runs on them; I moved the Circles platform off both onto Ansible.
+- **Prometheus, Grafana, Loki, Tempo and Alertmanager** for metrics, logs, traces and paging, with **Blackbox** for external probes and **cAdvisor** for container-level detail. An alert that cannot fire is worse than no alert, so the rules have their own unit tests that run in CI.
 - **Borg** for backups, on a tiered schedule, with restores actually exercised.
-- **PostgreSQL** with replication, failover and pooling.
+- **PostgreSQL** with replication, failover and pooling, and **Supabase** for app backends. **Kafka** and **MQTT** where data has to stream.
+- **Netlify**, **DigitalOcean** and **AWS** when a thing belongs in the cloud instead of on my own hardware.
 - **Self-hosted services** for my own use, from code hosting to feeds and music, because I would rather run a thing than be a product inside it.
 - **umami** for privacy-friendly, cookie-free analytics, and **Listmonk** for the newsletter.
