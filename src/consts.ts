@@ -203,7 +203,10 @@ export const CONTACT = {
   TITLE: "Backend and infrastructure engineer",
   LOCATION: "Thailand",
   INTRO:
-    "I build backend systems and run the servers under them, these days for blockchain services that handle over 1.5 million requests a day. On the side I ship privacy-first apps for Android and macOS that keep your data on your own device. LINE is the quickest way to reach me.",
+    "I take a system from the interface to production, and keep it running there. Right now that is backend services and infrastructure for blockchain systems that handle over 1.5 million requests a day. On the side I ship privacy-first apps for Android and macOS.",
+  // The personal address the resume uses. SITE.EMAIL (dev@) stays the address
+  // for app support and the legal pages.
+  EMAIL: "tobias@leinss.xyz",
   // LINE's own add-friend link (LINE > Add friends > QR code > share). It works
   // whether or not "Allow others to add me by ID" is on.
   LINE: "https://line.me/ti/p/OG9YnkCIBY",
@@ -211,8 +214,8 @@ export const CONTACT = {
   // order. NAME must match a SOCIALS entry; the page fails the build otherwise.
   PROFILES: [
     { NAME: "linkedin", LABEL: "LinkedIn" },
-    { NAME: "twitter", LABEL: "X" },
     { NAME: "github", LABEL: "GitHub" },
+    { NAME: "twitter", LABEL: "X" },
   ],
 } as const
 
