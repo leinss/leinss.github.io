@@ -193,3 +193,27 @@ export const SOCIALS: Socials = [
     HREF: "https://www.youtube.com/@t_leinss",
   },
 ]
+
+// The contact card at /hi, which a QR code on Tobias's phone lock screen opens.
+// LINE stays out of SOCIALS: NAME there is a Feather icon name and feeds the
+// schema.org sameAs list in Head.astro, and Feather has no LINE glyph.
+// /tobias-leinss.vcf (the "Save contact" file) is built from these same values,
+// so the page and the saved contact show the same details.
+export const CONTACT = {
+  TITLE: "Backend and infrastructure engineer",
+  LOCATION: "Thailand",
+  INTRO:
+    "I build backend systems and run the servers under them, these days for blockchain services that handle over 1.5 million requests a day. On the side I ship privacy-first apps for Android and macOS that keep your data on your own device. LINE is the quickest way to reach me.",
+  // LINE's own add-friend link (LINE > Add friends > QR code > share). It works
+  // whether or not "Allow others to add me by ID" is on.
+  LINE: "https://line.me/ti/p/OG9YnkCIBY",
+  // SOCIALS entries shown on the card and saved in the contact file, in this
+  // order. NAME must match a SOCIALS entry; the page fails the build otherwise.
+  PROFILES: [
+    { NAME: "linkedin", LABEL: "LinkedIn" },
+    { NAME: "twitter", LABEL: "X" },
+    { NAME: "github", LABEL: "GitHub" },
+  ],
+} as const
+
+export const CONTACT_VCARD_PATH = "/tobias-leinss.vcf"
