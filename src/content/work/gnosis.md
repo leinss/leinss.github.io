@@ -7,7 +7,7 @@ dateEnd: "Present"
 
 Backend services and the full infrastructure behind the Circles protocol.
 
-[gnosis.io](https://www.gnosis.io)
+[gnosis.io](https://www.gnosis.io) · [aboutcircles.com](https://aboutcircles.com) · [hiir.world](https://hiir.world)
 
 **services**
 
@@ -36,3 +36,9 @@ proxy and TLS, firewalling, and rolling deploys across staging and production.
 Hub-satellite monitoring stack of Prometheus, Loki, Grafana, Tempo and
 Alertmanager, with remote-write from the satellites, central log shipping,
 and alerting on node, database and endpoint health.
+
+**hiir**
+
+Since August 2026 also [hiir.world](https://hiir.world), a loyalty app for the
+neighbourhood shops of Berlin-Kreuzberg: the React Native app, the shop
+backoffice, the API, analytics and CI, and Hiiro, the team's Slack assistant.

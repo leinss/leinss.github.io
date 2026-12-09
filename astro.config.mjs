@@ -9,7 +9,9 @@ export default defineConfig({
   // trailingSlash: "always",
   integrations: [
     mdx(),
-    sitemap(),
+    // /hi is the contact card a QR code opens; it carries a LINE add-friend
+    // link, so it stays out of the sitemap and carries a noindex tag.
+    sitemap({ filter: (page) => !/\/hi\/?$/.test(new URL(page).pathname) }),
   ],
   vite: {
     plugins: [tailwindcss()],
