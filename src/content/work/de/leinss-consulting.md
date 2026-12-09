@@ -2,7 +2,7 @@
 company: "Leinss Consulting"
 role: "Gründer & selbstständiger Berater"
 dateStart: "02/01/2025"
-dateEnd: "heute"
+dateEnd: "10/31/2026"
 ---
 
 Beratung für Web-Produkte und Prozessautomatisierung, durchgehend in eigener

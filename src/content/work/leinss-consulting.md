@@ -2,7 +2,7 @@
 company: "Leinss Consulting"
 role: "Founder & Independent Consultant"
 dateStart: "02/01/2025"
-dateEnd: "Present"
+dateEnd: "10/31/2026"
 ---
 
 Consultancy delivering web products and process automation, run end to end from
