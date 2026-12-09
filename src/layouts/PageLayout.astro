@@ -13,15 +13,16 @@ type Props = {
   image?: string;
   lang?: Lang;
   alternates?: Alternate[];
+  noindex?: boolean;
 };
 
-const { title, description, image, lang = "en", alternates } = Astro.props;
+const { title, description, image, lang = "en", alternates, noindex } = Astro.props;
 ---
 
 <!doctype html>
 <html lang={lang}>
   <head>
-    <Head title={`${title} | ${SITE.NAME}`} description={description} image={image} alternates={alternates} lang={lang} />
+    <Head title={`${title} | ${SITE.NAME}`} description={description} image={image} alternates={alternates} lang={lang} noindex={noindex} />
   </head>
   <body>
     <Header lang={lang} />
