@@ -200,10 +200,13 @@ export const SOCIALS: Socials = [
 // /tobias-leinss.vcf (the "Save contact" file) is built from these same values,
 // so the page and the saved contact show the same details.
 export const CONTACT = {
-  TITLE: "Backend and infrastructure engineer",
+  // The resume headline's accent ("Full-Stack, Infrastructure & AI") without
+  // "Senior", which the brand kit keeps off owned surfaces.
+  TITLE: "Full-stack, infrastructure and AI engineer",
   LOCATION: "Thailand",
   INTRO:
-    "I take a system from the interface to production, and keep it running there. Right now that is backend services and infrastructure for blockchain systems that handle over 1.5 million requests a day. On the side I ship privacy-first apps for Android and macOS.",
+    // "Ten" is the resume's count of apps that run inference on local models.
+    "I take a system from the interface to production and keep it running there, with AI agents in the daily loop. Right now that is the backend services and infrastructure under a blockchain protocol, over 1.5 million requests a day. On the side I ship privacy-first apps, ten of them running AI on local models.",
   // The personal address the resume uses. SITE.EMAIL (dev@) stays the address
   // for app support and the legal pages.
   EMAIL: "tobias@leinss.xyz",
